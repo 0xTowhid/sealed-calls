@@ -1,18 +1,18 @@
-=== keep  commit 69f1c307a39e7c2e3ba2cbc20ca767c14414fcb6  Wed Dec 16 17:30:31 UTC 2026
-[17:30:34] key check OK: ed25519:27UZSb35hjW4WNTnuksquFzLMrm2AfCJuvayQgFKPc8u is a full-access key of to69.testnet
-[17:30:39] keeper: 4 channel(s) on app.to69.testnet; to69.testnet: Native account balance           8.599709899911908407407434 NEAR 
-[17:30:42] period 38 has not ended yet (current 38)
-[17:30:45] settle channel 1 period 37 (held 0)
-    │    Transaction ID: GAbtTmnX53EbW74gAeq2G86kBm7YX3MsdsnhchssZjGM
-    │      EVENT_JSON:{"standard":"sealedcalls","version":"2.0.0","event":"period_settled","data":[{"channel":1,"period":37,"signals":0,"score_bps":0,"released":false,"held":"0"}]}
+=== keep  commit 69f1c307a39e7c2e3ba2cbc20ca767c14414fcb6  Wed Dec 16 23:31:11 UTC 2026
+[23:31:14] key check OK: ed25519:27UZSb35hjW4WNTnuksquFzLMrm2AfCJuvayQgFKPc8u is a full-access key of to69.testnet
+[23:31:19] keeper: 4 channel(s) on app.to69.testnet; to69.testnet: Native account balance           8.597102347844076007407434 NEAR 
+[23:31:24] settle channel 0 period 38 (held 0)
+    │    Transaction ID: 6JmFrY5D3L8ZpWczYEdzwhisnLnFpuZbHkNVML51L958
+    │      EVENT_JSON:{"standard":"sealedcalls","version":"2.0.0","event":"period_settled","data":[{"channel":0,"period":38,"signals":0,"score_bps":0,"released":false,"held":"0"}]}
     Function execution return value (printed to stdout):
-[17:30:52]    period 37: {"status":"Settled","signals":0,"sum_bps":0,"score_bps":0,"released":false,"held":"0","settled_at_ms":1797442249236}
-[17:30:53] period 38 has not ended yet (current 38)
-[17:30:57] settle channel 2 period 37 (held 0)
-    │    Transaction ID: DWTd8ayZHARvSEgSd8KnAdME1BVHZxTfcdDHhWy7FPbG
-    │      EVENT_JSON:{"standard":"sealedcalls","version":"2.0.0","event":"period_settled","data":[{"channel":2,"period":37,"signals":0,"score_bps":0,"released":false,"held":"0"}]}
+[23:31:32]    period 38: {"status":"Settled","signals":0,"sum_bps":0,"score_bps":0,"released":false,"held":"0","settled_at_ms":1797463888465}
+[23:31:32] period 39 has not ended yet (current 39)
+[23:31:35] period 38 has not ended yet (current 38)
+[23:31:38] period 38 has not ended yet (current 38)
+[23:31:42] settle channel 3 period 35 (held 0)
+    │    Transaction ID: 6L2FgU9K5jyB3TbexTHeiKCsjjQGzDvkE4kTuuuq7HUH
+    │      EVENT_JSON:{"standard":"sealedcalls","version":"2.0.0","event":"period_settled","data":[{"channel":3,"period":35,"signals":0,"score_bps":0,"released":false,"held":"0"}]}
     Function execution return value (printed to stdout):
-[17:31:04]    period 37: {"status":"Settled","signals":0,"sum_bps":0,"score_bps":0,"released":false,"held":"0","settled_at_ms":1797442261341}
-[17:31:05] period 38 has not ended yet (current 38)
-[17:31:08] period 35 has not ended yet (current 35)
-[17:31:08] keeper done
+[23:31:50]    period 35: {"status":"Settled","signals":0,"sum_bps":0,"score_bps":0,"released":false,"held":"0","settled_at_ms":1797463906652}
+[23:31:51] period 36 has not ended yet (current 36)
+[23:31:51] keeper done
