@@ -1,8 +1,13 @@
-=== keep  commit 69f1c307a39e7c2e3ba2cbc20ca767c14414fcb6  Sat Dec 26 01:35:15 UTC 2026
-[01:35:19] key check OK: ed25519:27UZSb35hjW4WNTnuksquFzLMrm2AfCJuvayQgFKPc8u is a full-access key of to69.testnet
-[01:35:27] keeper: 4 channel(s) on app.to69.testnet; to69.testnet: Native account balance           8.547545183006354407407434 NEAR 
-[01:35:32] period 48 has not ended yet (current 48)
-[01:35:35] period 47 has not ended yet (current 47)
-[01:35:39] period 47 has not ended yet (current 47)
-[01:35:43] period 45 has not ended yet (current 45)
-[01:35:43] keeper done
+=== keep  commit 69f1c307a39e7c2e3ba2cbc20ca767c14414fcb6  Sat Dec 26 07:46:54 UTC 2026
+[07:46:57] key check OK: ed25519:27UZSb35hjW4WNTnuksquFzLMrm2AfCJuvayQgFKPc8u is a full-access key of to69.testnet
+[07:47:02] keeper: 4 channel(s) on app.to69.testnet; to69.testnet: Native account balance           8.547545183006354407407434 NEAR 
+[07:47:06] period 48 has not ended yet (current 48)
+[07:47:09] settle channel 1 period 47 (held 0)
+    │    Transaction ID: mhr2V2xku2davczS7JxyWcgEvTHPYYmSKgCHfKUFYas
+    │      EVENT_JSON:{"standard":"sealedcalls","version":"2.0.0","event":"period_settled","data":[{"channel":1,"period":47,"signals":0,"score_bps":0,"released":false,"held":"0"}]}
+    Function execution return value (printed to stdout):
+[07:47:17]    period 47: {"status":"Settled","signals":0,"sum_bps":0,"score_bps":0,"released":false,"held":"0","settled_at_ms":1798271233812}
+[07:47:18] period 48 has not ended yet (current 48)
+[07:47:21] period 47 has not ended yet (current 47)
+[07:47:25] period 45 has not ended yet (current 45)
+[07:47:25] keeper done
