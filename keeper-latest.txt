@@ -1,8 +1,18 @@
-=== keep  commit 69f1c307a39e7c2e3ba2cbc20ca767c14414fcb6  Tue Dec 29 17:51:53 UTC 2026
-[17:51:56] key check OK: ed25519:27UZSb35hjW4WNTnuksquFzLMrm2AfCJuvayQgFKPc8u is a full-access key of to69.testnet
-[17:52:01] keeper: 4 channel(s) on app.to69.testnet; to69.testnet: Native account balance           8.529288899866855807407434 NEAR 
-[17:52:05] period 51 has not ended yet (current 51)
-[17:52:07] period 51 has not ended yet (current 51)
-[17:52:10] period 51 has not ended yet (current 51)
-[17:52:14] period 48 has not ended yet (current 48)
-[17:52:14] keeper done
+=== keep  commit 69f1c307a39e7c2e3ba2cbc20ca767c14414fcb6  Tue Dec 29 23:25:01 UTC 2026
+[23:25:05] key check OK: ed25519:27UZSb35hjW4WNTnuksquFzLMrm2AfCJuvayQgFKPc8u is a full-access key of to69.testnet
+[23:25:12] keeper: 4 channel(s) on app.to69.testnet; to69.testnet: Native account balance           8.529288899866855807407434 NEAR 
+[23:25:19] settle channel 0 period 51 (held 0)
+    │    Transaction ID: 7iR8CtJmmdCE4EdTipLtL51sotWDsN7zA1FCWJwjmEy4
+    │      EVENT_JSON:{"standard":"sealedcalls","version":"2.0.0","event":"period_settled","data":[{"channel":0,"period":51,"signals":0,"score_bps":0,"released":false,"held":"0"}]}
+    Function execution return value (printed to stdout):
+[23:25:28]    period 51: {"status":"Settled","signals":0,"sum_bps":0,"score_bps":0,"released":false,"held":"0","settled_at_ms":1798586724255}
+[23:25:29] period 52 has not ended yet (current 52)
+[23:25:32] period 51 has not ended yet (current 51)
+[23:25:36] period 51 has not ended yet (current 51)
+[23:25:42] settle channel 3 period 48 (held 0)
+    │    Transaction ID: F1MERHjjBqqSgU26yj89NqWxh8U3KiiZP299Kp6P92Xc
+    │      EVENT_JSON:{"standard":"sealedcalls","version":"2.0.0","event":"period_settled","data":[{"channel":3,"period":48,"signals":0,"score_bps":0,"released":false,"held":"0"}]}
+    Function execution return value (printed to stdout):
+[23:25:51]    period 48: {"status":"Settled","signals":0,"sum_bps":0,"score_bps":0,"released":false,"held":"0","settled_at_ms":1798586747161}
+[23:25:52] period 49 has not ended yet (current 49)
+[23:25:52] keeper done
