@@ -1,8 +1,18 @@
-=== keep  commit 69f1c307a39e7c2e3ba2cbc20ca767c14414fcb6  Sat Jan  2 05:51:28 UTC 2027
-[05:51:32] key check OK: ed25519:27UZSb35hjW4WNTnuksquFzLMrm2AfCJuvayQgFKPc8u is a full-access key of to69.testnet
-[05:51:38] keeper: 4 channel(s) on app.to69.testnet; to69.testnet: Native account balance           8.511030793172466607407434 NEAR 
-[05:51:40] period 55 has not ended yet (current 55)
-[05:51:43] period 54 has not ended yet (current 54)
-[05:51:46] period 54 has not ended yet (current 54)
-[05:51:48] period 52 has not ended yet (current 52)
-[05:51:48] keeper done
+=== keep  commit 69f1c307a39e7c2e3ba2cbc20ca767c14414fcb6  Sat Jan  2 13:28:22 UTC 2027
+[13:28:25] key check OK: ed25519:27UZSb35hjW4WNTnuksquFzLMrm2AfCJuvayQgFKPc8u is a full-access key of to69.testnet
+[13:28:33] keeper: 4 channel(s) on app.to69.testnet; to69.testnet: Native account balance           8.511030793172466607407434 NEAR 
+[13:28:37] period 55 has not ended yet (current 55)
+[13:28:40] settle channel 1 period 54 (held 0)
+    │    Transaction ID: 6oxhuDAPcRDESWsRTEXsfs5HhJbdi3BzcFYYcFzX3YaX
+    │      EVENT_JSON:{"standard":"sealedcalls","version":"2.0.0","event":"period_settled","data":[{"channel":1,"period":54,"signals":0,"score_bps":0,"released":false,"held":"0"}]}
+    Function execution return value (printed to stdout):
+[13:28:49]    period 54: {"status":"Settled","signals":0,"sum_bps":0,"score_bps":0,"released":false,"held":"0","settled_at_ms":1798896525904}
+[13:28:50] period 55 has not ended yet (current 55)
+[13:28:54] settle channel 2 period 54 (held 0)
+    │    Transaction ID: Bs6WvE41Cep2yt9nsXJCnECWqSCsrKfWiGLpjRtSwjR3
+    │      EVENT_JSON:{"standard":"sealedcalls","version":"2.0.0","event":"period_settled","data":[{"channel":2,"period":54,"signals":0,"score_bps":0,"released":false,"held":"0"}]}
+    Function execution return value (printed to stdout):
+[13:29:03]    period 54: {"status":"Settled","signals":0,"sum_bps":0,"score_bps":0,"released":false,"held":"0","settled_at_ms":1798896539791}
+[13:29:04] period 55 has not ended yet (current 55)
+[13:29:07] period 52 has not ended yet (current 52)
+[13:29:07] keeper done
