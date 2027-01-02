@@ -1,13 +1,8 @@
-=== keep  commit 69f1c307a39e7c2e3ba2cbc20ca767c14414fcb6  Sat Jan  2 00:01:40 UTC 2027
-[00:01:44] key check OK: ed25519:27UZSb35hjW4WNTnuksquFzLMrm2AfCJuvayQgFKPc8u is a full-access key of to69.testnet
-[00:01:48] keeper: 4 channel(s) on app.to69.testnet; to69.testnet: Native account balance           8.512335256480541107407434 NEAR 
-[00:01:53] settle channel 0 period 54 (held 0)
-    │    Transaction ID: 9R2sMTdqp7fSaJT56RYw8i44THawrcjJ1sLjbQf4eecm
-    │      EVENT_JSON:{"standard":"sealedcalls","version":"2.0.0","event":"period_settled","data":[{"channel":0,"period":54,"signals":0,"score_bps":0,"released":false,"held":"0"}]}
-    Function execution return value (printed to stdout):
-[00:02:00]    period 54: {"status":"Settled","signals":0,"sum_bps":0,"score_bps":0,"released":false,"held":"0","settled_at_ms":1798848117511}
-[00:02:01] period 55 has not ended yet (current 55)
-[00:02:03] period 54 has not ended yet (current 54)
-[00:02:07] period 54 has not ended yet (current 54)
-[00:02:10] period 52 has not ended yet (current 52)
-[00:02:10] keeper done
+=== keep  commit 69f1c307a39e7c2e3ba2cbc20ca767c14414fcb6  Sat Jan  2 05:51:28 UTC 2027
+[05:51:32] key check OK: ed25519:27UZSb35hjW4WNTnuksquFzLMrm2AfCJuvayQgFKPc8u is a full-access key of to69.testnet
+[05:51:38] keeper: 4 channel(s) on app.to69.testnet; to69.testnet: Native account balance           8.511030793172466607407434 NEAR 
+[05:51:40] period 55 has not ended yet (current 55)
+[05:51:43] period 54 has not ended yet (current 54)
+[05:51:46] period 54 has not ended yet (current 54)
+[05:51:48] period 52 has not ended yet (current 52)
+[05:51:48] keeper done
